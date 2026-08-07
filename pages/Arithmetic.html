@@ -6,31 +6,33 @@
     <title>Sum</title>
 </head>
 <body>
-    <button type="button" onclick="document.getElementById('getSum').innerHTML = Date()"> click me to display button</button>
+     <input type="number" id="number1">
+    <br><br>
 
-<p id="getSum"></p>
+    <input type="number" id="number2">
+    <br><br>
 
-<input type="text" id="number1" placeholder="Enter number 1"> <br/><br/>
-    <input type="text" id="number2" placeholder="Enter number 2"> <br/><br/>
-    
-    <button type="button" onclick="getSum()">Click me to display sum</button> <br/><br/>
-    
-    <input type="text" id="result" placeholder="Result" readonly>
-    <p>sum is: <input type="text" id="sum" readonly></p>
-    <p>diff is: <input type="text" id="sum" readonly></p>
-    <p>quo is: <input type="text" id="quo" readonly></p>
-    <p>pro is: <input type="text" id="pro" readonly></p>
-    <p>mod is: <input type="text" id="mod" readonly></p>
+    <button onclick="getResult()">Click Me</button>
+
+    <p id="result"></p>
+
+<button type="button" onclick="getResult()">Click Me</button>
+
+<p>Sum: <input type="text" id="sum" readonly></p>
+<p>Difference: <input type="text" id="diff" readonly></p>
+<p>Quotient: <input type="text" id="quo" readonly></p>
+<p>Product: <input type="text" id="pro" readonly></p>
+<p>Modulus: <input type="text" id="mod" readonly></p>
 
     <script>
-        // Renamed function from getSum() to calculateSum() to prevent conflicts
-        function getSum() {
-            var num1 = parseFloat(document.getElementById("number1").value);
-            var num2 = parseFloat(document.getElementById("number2").value);
-            var sum = num1 + num2;
-            var diff = num1 - num2;
-            var quo = num1 / num2;
-            var pro = num1 * num2;
-            var mod = num1 % num2;
-        }
-    </script>
+function getResult() {
+    var num1 = Number(document.getElementById("number1").value);
+    var num2 = Number(document.getElementById("number2").value);
+
+    document.getElementById("sum").value = num1 + num2;
+    document.getElementById("diff").value = num1 - num2;
+    document.getElementById("quo").value = num1 / num2;
+    document.getElementById("pro").value = num1 * num2;
+    document.getElementById("mod").value = num1 % num2;
+}
+</script>
