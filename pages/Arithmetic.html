@@ -25,14 +25,21 @@
 <p>Modulus: <input type="text" id="mod" readonly></p>
 
     <script>
-function getResult() {
-    var num1 = Number(document.getElementById("number1").value);
-    var num2 = Number(document.getElementById("number2").value);
+        function getResult() {
+            var num1 = Number(document.getElementById("number1").value);
+            var num2 = Number(document.getElementById("number2").value);
 
-    document.getElementById("sum").value = num1 + num2;
-    document.getElementById("diff").value = num1 - num2;
-    document.getElementById("quo").value = num1 / num2;
-    document.getElementById("pro").value = num1 * num2;
-    document.getElementById("mod").value = num1 % num2;
-}
-</script>
+            var sum = num1 + num2;
+            var diff = num1 - num2;
+            var quo = num1 / num2;
+            var pro = num1 * num2;
+            var mod = num1 % num2;
+
+            document.getElementById("result").innerHTML =
+                "The sum is: " + sum + "<br/>" +
+                "The difference is: " + diff + "<br/>" +
+                "The quotient is: " + quo + "<br/>" +
+                "The product is: " + pro + "<br/>" +
+                "The modulus is: " + mod;
+        }
+    </script>
