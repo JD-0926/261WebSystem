@@ -7,9 +7,13 @@ p.value {
 }
 
 body {
-  background-color: lightblue;
+  background-color: #f4f1ea;
 }
 
 h1,h2,p {
     text-align: center;
+}
+
+p {
+    color: #1a3c5e;
 }
