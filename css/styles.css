@@ -9,3 +9,7 @@ p.value {
 body {
   background-color: lightblue;
 }
+
+h1,h2,p {
+    text-align: center;
+}
