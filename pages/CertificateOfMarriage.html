@@ -6,7 +6,7 @@
     <title>Certificate of Marriage</title>
 </head>
 <body>
-    <form>
+   <form id="marriageForm">
     <table border="1" width="100%">
         <tr>
             <td colspan="2">municipal Form No. 97<br>
@@ -777,5 +777,35 @@
     </tr>
 </table>
 
+<script>
+if (!complete) {
+    alert("Please fill in all the information before submitting.");
+    return;
+    }
+
+    document.getElementById("marriageForm").style.display = "none";
+
+    document.getElementById("output").innerHTML =
+        "<h2 align='center'>SUCCESSFULLY SUBMITTED!</h2>" +
+        "<p align='center'>All information has been submitted.</p>" +
+        "<div align='center'>" +
+        "<button type='button' onclick='goBack()'>BACK</button>" +
+        "</div>";
+});
+
+function goBack() {
+    document.getElementById("marriageForm").style.display = "block";
+    document.getElementById("output").innerHTML = "";
+}
+</script>
+
 </body>
+<br>
+
+<div align="center">
+    <button type="submit">SUBMIT</button>
+</div>
+
+<div id="output"></div>
+</form>
 </html>
