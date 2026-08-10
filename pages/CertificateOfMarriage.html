@@ -777,29 +777,6 @@
     </tr>
 </table>
 
-<script>
-if (!complete) {
-    alert("Please fill in all the information before submitting.");
-    return;
-    }
-
-    document.getElementById("marriageForm").style.display = "none";
-
-    document.getElementById("output").innerHTML =
-        "<h2 align='center'>SUCCESSFULLY SUBMITTED!</h2>" +
-        "<p align='center'>All information has been submitted.</p>" +
-        "<div align='center'>" +
-        "<button type='button' onclick='goBack()'>BACK</button>" +
-        "</div>";
-});
-
-function goBack() {
-    document.getElementById("marriageForm").style.display = "block";
-    document.getElementById("output").innerHTML = "";
-}
-</script>
-
-</body>
 <br>
 
 <div align="center">
@@ -807,5 +784,35 @@ function goBack() {
 </div>
 
 <div id="output"></div>
+
+</form>
+
+<script>
+
+document.getElementById("marriageForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    var inputs = document.querySelectorAll(
+        "#marriageForm input[type='text'], #marriageForm textarea"
+    );
+
+    var complete = true;
+
+    for (var i = 0; i < inputs.length; i++) {
+
+        if (inputs[i].value.trim() === "") {
+
+            complete = false;
+
+            inputs[i].focus();
+
+            break;
+        }
+    }
+
+</script>
+
+</body>
 </form>
 </html>
