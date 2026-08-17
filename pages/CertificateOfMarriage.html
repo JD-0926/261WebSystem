@@ -20,37 +20,43 @@
 </head>
 <body>
    <form id="marriageForm">
-    <table border="1" width="100%">
-        <tr>
-            <td colspan="2">municipal Form No. 97<br>
+    <div class="container border p-3 my-3 border-dark rounded">
+
+    <div class="alert alert-success text-center">
+        <div class="row">
+            <div class="col-sm-6">
+                municipal Form No. 97<br>
                 (revised August 2016)
-            </td>
-            <td colspan="2">
+            </div>
+            <div class="col-sm-6">
                 Republic of the Philippines<br>
                 OFFICE OF THE CIVIL REGISTRAR GENERAL
-            </td>
-        </tr>
+            </div>
+        </div>
         
 
-    <tr>
-        <td colspan="4" align="center">
-            <h1>CERTIFICATE OF MARRIAGE</h1>
-        </td>
-    </tr>
-    <tr>
-        <td>Province</td>
-        <td colspan="2">
-            <input type="text" id="province">
-        </td>
-        <td>Registry No.<input type="text" id="registry"></td>
-    </tr>
+    <h1>CERTIFICATE OF MARRIAGE</h1>
+    </div>
 
-    <tr>
-        <td>City/Municipality</td>
-        <td colspan="3">
-            <input type="text" id="city">
-        </td> 
-    </tr>
+    <div class="alert alert-warning">
+        <div class="row">
+            <div class="col-sm-2">Province</div>
+            <div class="col-sm-7">
+                <input type="text" id="province" class="form-control">
+            </div>
+            <div class="col-sm-3">
+                Registry No.
+                <input type="text" id="registry" class="form-control">
+            </div>
+        </div>
+
+        <div class="row mt-2">
+            <div class="col-sm-2">City/Municipality</div>
+            <div class="col-sm-10">
+                <input type="text" id="city" class="form-control">
+            </div>
+        </div>
+    </div>
 
     <tr>
         <th colspan="2">HUSBAND</th>
