@@ -120,79 +120,67 @@
             </div>
         </div>
 
-    <tr>
-        <td>4a. Sex</td>
-        <td>
-            <input type="radio" name="husbandSex" value="Male"> Male
-            <input type="radio" name="husbandSex" value="Female"> Female
-        </td>
-        <td colspan="2">
-            <input type="radio" name="wifeSex" value="Male"> Male
-            <input type="radio" name="wifeSex" value="Female"> Female
-        </td>
-    </tr>
+    <div class="col-sm-6">
+            <div class="alert alert-info">
+                <h2>WIFE</h2>
 
-    <tr>
-        <td>4b. Citizenship</td>
-        <td><input type="text"></td>
-        <td colspan="2"><input type="text"></td>
-    </tr>
+                <p>1. Name of Contracting Parties</p>
 
-    <tr>
-        <td>5. Residence</td>
-        <td>
-            <input type="text" size="50">
-        </td>
-        <td colspan="2">
-            <input type="text" size="50">
-        </td>
-    </tr>
+                First:
+                <input type="text" id="wifeFirst" class="form-control">
+                Middle:
+                <input type="text" id="wifeMiddle" class="form-control">
+                Last:
+                <input type="text" id="wifeLast" class="form-control">
 
-    <tr>
-        <td>6. Religion/Religious Sect</td>
-        <td><input type="text"></td>
-        <td colspan="2"><input type="text"></td>
-    </tr>
+                <p class="mt-3">2a. Date of Birth</p>
 
-     <tr>
-        <td>7. Civil Status</td>
-        <td><input type="text"></td>
-        <td colspan="2"><input type="text"></td>
-    </tr>
+                Day:
+                <input type="text" class="form-control">
+                Month:
+                <input type="text" class="form-control">
+                Year:
+                <input type="text" class="form-control">
+                Age:
+                <input type="text" class="form-control">
 
-    <tr>
-        <td>8. Name of Father</td>
-        <td>
-            First: <input type="text"><br>
-            Middle: <input type="text"><br>
-            Last: <input type="text">
-        </td>
-        <td colspan="2">
-            First: <input type="text"><br>
-            Middle: <input type="text"><br>
-            Last: <input type="text">
-        </td>
-    </tr>
+                <p class="mt-3">3. Place of Birth</p>
 
-    <tr>
-        <td>9. Citizenship</td>
-        <td><input type="text"></td>
-        <td colspan="2"><input type="text"></td>
-    </tr>
+                City/Municipality:
+                <input type="text" class="form-control">
+                Province:
+                <input type="text" class="form-control">
+                Country:
+                <input type="text" class="form-control">
 
-    <tr>
-        <td>10. Maiden Name of Mother</td>
-        <td>
-            First: <input type="text"><br>
-            Middle: <input type="text"><br>
-            Last: <input type="text">
-        </td>
-        <td colspan="2">
-            First: <input type="text"><br>
-            Middle: <input type="text"><br>
-            Last: <input type="text">
-        </td>
-    </tr>
+                <p class="mt-3">4a. Sex</p>
+
+                <div class="form-check form-check-inline">
+                    <input type="radio" class="form-check-input"
+                           name="wifeSex" value="Male">
+                    <label class="form-check-label">Male</label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input type="radio" class="form-check-input"
+                           name="wifeSex" value="Female">
+                    <label class="form-check-label">Female</label>
+                </div>
+
+                <p class="mt-3">4b. Citizenship</p>
+                <input type="text" class="form-control">
+
+                <p class="mt-3">5. Residence</p>
+                <input type="text" class="form-control">
+
+                <p class="mt-3">6. Religion/Religious Sect</p>
+                <input type="text" class="form-control">
+
+                <p class="mt-3">7. Civil Status</p>
+                <input type="text" class="form-control">
+            </div>
+        </div>
+    </div>
 
     <tr>
         <td>11. Citizenship</td>
