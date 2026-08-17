@@ -58,55 +58,67 @@
         </div>
     </div>
 
-    <tr>
-        <th colspan="2">HUSBAND</th>
-        <th colspan="2">WIFE</th>
-    </tr>
+      <div class="row">
+        <div class="col-sm-6">
+            <div class="alert alert-info">
+                <h2>HUSBAND</h2>
 
-    <tr>
-        <td>1. Name of Contracting Parties</td>
-        <td>
-            First: <input type="text" id="husbandFirst"><br>
-            Middle: <input type="text" id="husbandMiddle"><br>
-            Last: <input type="text" id="husbandLast">
-        </td>
-        <td colspan="2">
-            First: <input type="text" id="wifeFirst"><br>
-            Middle: <input type="text" id="wifeMiddle"><br>
-            Last: <input type="text" id="wifeLast">
-        </td>
-    </tr>
+                <p>1. Name of Contracting Parties</p>
 
-     <tr>
-        <td>2a. Date of Birth</td>
-        <td>
-            Day: <input type="text" size="3">
-            Month: <input type="text" size="3">
-            Year: <input type="text" size="5"><br>
-            Age: <input type="text" size="5">
-        </td>
-        <td>
-            Day: <input type="text" size="3">
-            Month: <input type="text" size="3">
-            Year: <input type="text" size="5"><br>
-            Age: <input type="text" size="5">
-        </td>
-        <td></td>
-    </tr>
+                First:
+                <input type="text" id="husbandFirst" class="form-control">
+                Middle:
+                <input type="text" id="husbandMiddle" class="form-control">
+                Last:
+                <input type="text" id="husbandLast" class="form-control">
 
-    <tr>
-        <td>3. Place of Birth</td>
-        <td>
-            City/Municipality: <input type="text"><br>
-            Province: <input type="text"><br>
-            Country: <input type="text">
-        </td>
-        <td colspan="2">
-            City/Municipality: <input type="text"><br>
-            Province: <input type="text"><br>
-            Country: <input type="text">
-        </td>
-    </tr>
+                <p class="mt-3">2a. Date of Birth</p>
+
+                Day:
+                <input type="text" class="form-control">
+                Month:
+                <input type="text" class="form-control">
+                Year:
+                <input type="text" class="form-control">
+                Age:
+                <input type="text" class="form-control">
+
+                <p class="mt-3">3. Place of Birth</p>
+
+                City/Municipality:
+                <input type="text" class="form-control">
+                Province:
+                <input type="text" class="form-control">
+                Country:
+                <input type="text" class="form-control">
+
+                <p class="mt-3">4a. Sex</p>
+
+                <div class="form-check form-check-inline">
+                    <input type="radio" class="form-check-input"
+                           name="husbandSex" value="Male">
+                    <label class="form-check-label">Male</label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input type="radio" class="form-check-input"
+                           name="husbandSex" value="Female">
+                    <label class="form-check-label">Female</label>
+                </div>
+
+                <p class="mt-3">4b. Citizenship</p>
+                <input type="text" class="form-control">
+
+                <p class="mt-3">5. Residence</p>
+                <input type="text" class="form-control">
+
+                <p class="mt-3">6. Religion/Religious Sect</p>
+                <input type="text" class="form-control">
+
+                <p class="mt-3">7. Civil Status</p>
+                <input type="text" class="form-control">
+            </div>
+        </div>
 
     <tr>
         <td>4a. Sex</td>
