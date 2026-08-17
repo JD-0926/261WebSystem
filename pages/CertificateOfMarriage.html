@@ -792,14 +792,6 @@
 
 </form>
 
-<div align="center">
-    <button type="submit">SUBMIT</button>
-</div>
-
-<div id="output"></div>
-
-</form>
-
 <script>
 
 document.getElementById("marriageForm").addEventListener("submit", function(event) {
@@ -849,10 +841,10 @@ document.getElementById("marriageForm").addEventListener("submit", function(even
     document.getElementById("marriageForm").style.display = "none";
 
     document.getElementById("output").innerHTML =
-        "<h2 align='center'>SUCCESSFULLY SUBMITTED!</h2>" +
-        "<p align='center'>All information has been submitted.</p>" +
-        "<div align='center'>" +
-        "<button type='button' onclick='goBack()'>BACK</button>" +
+        "<div class='alert alert-success text-center'>" +
+        "<h2>SUCCESSFULLY SUBMITTED!</h2>" +
+        "<p>All information has been submitted.</p>" +
+        "<button type='button' class='btn btn-primary' onclick='goBack()'>BACK</button>" +
         "</div>";
 
 });
@@ -868,5 +860,4 @@ function goBack() {
 </script>
 
 </body>
-</form>
 </html>
