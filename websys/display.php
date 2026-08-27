@@ -15,11 +15,34 @@
         $multi = $number1 * $number2;
         $division = $number1 / $number2;
 
-        echo
-        echo "<h1> sum of $number1 and $number2 is $sum.</h1>";
-        echo "<h1> diff of $number1 and $number2 is $minus.</h1>";
-        echo "<h1> product of $number1 and $number2 is $multi.</h1>";
-        echo "<h1> quo of $number1 and $number2 is $division.</h1>";
+        echo "
+        <table border='1'>
+            <tr>
+                <th>Operation</th>
+                <th>Answer</th>
+            </tr>
+
+            <tr>
+                <td>Sum of $number1 and $number2</td>
+                <td>$sum</td>
+            </tr>
+
+            <tr>
+                <td>Difference of $number1 and $number2</td>
+                <td>$minus</td>
+            </tr>
+
+            <tr>
+                <td>Product of $number1 and $number2</td>
+                <td>$multi</td>
+            </tr>
+
+            <tr>
+                <td>Quotient of $number1 and $number2</td>
+                <td>$division</td>
+            </tr>
+        </table>
+        ";
     }
     ?>
 </body>
