@@ -28,37 +28,39 @@
     </table>
 
     <?php
-    $conn = mysql_connect("localhost","root","test","jpcs");
+    $conn = mysqli_connect("localhost", "root", "", "test");
+    
     if (!$conn) {
         die("connection failed: " . mysqli_connect_error());
     }else{
         echo "connected successfully";
         }
     
-    if(isset($_POST['submit'])) {
+    if (isset($_POST['submit'])) {
+
         $code = $_POST['code'];
         $description = $_POST['description'];
-        $address = $_POST['adress'];
+        $address = $_POST['address'];
 
-        $sql = "insert into scchool (code, description. address)
-                values('$code', '$description', 'address')";
-        if (mysqli_query($conn, $sql_insert)) {
+        $sql = "insert into school (code, description, address)
+                values('$code', '$description', '$address')";
+        if (mysqli_query($conn, $sql)) {
             echo "new record created successfully";
         }else {
-            echo "error: " . $sql_insert . "<br>" . mysqli_error($conn);
+            echo "error: " . $sql . "<br>" . mysqli_error($conn);
         }
     }
 
     $sql = "select 
         school.id,
-        school 'code' as school_code,
-        school.description as school.description,
-        school.address as school.address
+        school.`code` as school_code,
+        school.description as school_description,
+        school.address as school_address
         from
-        scchool
+        school
         ";
-    $result = mysql_query(conn, $sql);
-    if (mysql_num_rows($result) > 0) {
+    $result = mysqli_query($conn, $sql);
+    if (mysqli_num_rows($result) > 0) {
         echo "<table border='1'>";
         echo "<tr>";
         echo "<th>ID</th>";
