@@ -13,7 +13,7 @@
                 <td><input type="text" name="code" placeholder="enter cde"></td>
             </tr>
             <tr>
-                <td>enter description</td>a
+                <td>enter description</td>
                 <td><input type="text" name="description" placeholder="description"></td>
             </tr>
             <tr>
@@ -28,13 +28,6 @@
     </table>
 
     <?php
-    $conn = mysqli_connect("localhost", "root", "", "test");
-    
-    if (!$conn) {
-        die("connection failed: " . mysqli_connect_error());
-    }else{
-        echo "connected successfully";
-        }
     
     if (isset($_POST['submit'])) {
 
@@ -51,6 +44,8 @@
         }
     }
 
+        include "connect.php";
+
     $sql = "select 
         school.id,
         school.`code` as school_code,
@@ -59,27 +54,31 @@
         from
         school
         ";
-    $result = mysqli_query($conn, $sql);
-    if (mysqli_num_rows($result) > 0) {
-        echo "<table border='1'>";
-        echo "<tr>";
-        echo "<th>ID</th>";
-        echo "<th>Code</th>";
-        echo "<th>Description</th>";
-        echo "<th>Address</th>";
-        echo "</tr>";
-        while($row = mysqli_fetch_assoc($result)) {
+
+        $result = mysqli_query($conn, $sql);
+        if (mysqli_num_rows($result) > 0) {
+            echo "<table border='1'>";
             echo "<tr>";
-            echo "<td>" . $row["id"] . "</td>";
-            echo "<td>" . $row["school_code"] . "</td>";
-            echo "<td>" . $row["school_description"] . "</td>";
-            echo "<td>" . $row["school_address"] . "</td>";
+            echo "<th>ID</th>";
+            echo "<th>Code</th>";
+            echo "<th>Description</th>";
+            echo "<th>Address</th>";
             echo "</tr>";
+            while($row = mysqli_fetch_object($result)) {
+                echo "<tr>";
+                echo "<td>" . $row->id . "</td>";
+                echo "<td>" . $row->school_code. "</td>";
+                echo "<td>" . $row->school_description . "</td>";
+                echo "<td>" . $row->school_address . "</td>";
+                echo "<td><a href= 'process.php?action=del&id=" . $row->id . "'
+                                onclick='return confirm(\"are you sure you want to delete this record?\");'>
+                                delete</a></td>";
+                echo "</tr>";
+            }
+            echo "</table>";
+        }else {
+            echo "0 results";
         }
-        echo "</table>";
-    }else {
-        echo "0 results";
-    }
     ?>
 </body>
 </html>
