@@ -13,7 +13,7 @@
                 <td><input type="text" name="code" placeholder="enter cde"></td>
             </tr>
             <tr>
-                <td>enter description</td>
+                <td>enter description</td>a
                 <td><input type="text" name="description" placeholder="description"></td>
             </tr>
             <tr>
