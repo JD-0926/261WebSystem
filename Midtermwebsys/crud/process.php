@@ -7,7 +7,7 @@ if (isset($_POST['submit'])) {
         $description = mysqli_real_escape_string($conn, $_POST['description']);
         $address = mysqli_real_escape_string($conn, $_POST['address']);
 
-        $insert_sql = "INSERT INTO school (codS, description, address)
+        $insert_sql = "INSERT INTO school (code, description, address)
                         VALUES ('$code', '$description', '$address')";
 
         if (mysqli_query($conn, $insert_sql)) {
@@ -27,4 +27,20 @@ if (isset($_POST['submit'])) {
             echo "<p>Error deleting record: " . mysqli_error($conn) . "</p>";
         }
     }
+
+    if(isset($_POST['subUpdate'])) {
+    $id = $_POST['id'];
+    $code = mysqli_real_escape_string($conn, $_POST['code']);
+    $description = mysqli_real_escape_string($conn, $_POST['description']);
+    $address = mysqli_real_escape_string($conn, $_POST['address']);
+
+    $sql_update = "UPDATE school SET `code`='$code', description='$description', address='$address' WHERE id=$id";
+
+    if (mysqli_query($conn, $sql_update)) {
+        echo "<p>Record updated successfully.</p>";
+        header("Location: index.php");
+    } else {
+        echo "<p>Error updating record: " . mysqli_error($conn) . "</p>";
+    }
+}
     ?>

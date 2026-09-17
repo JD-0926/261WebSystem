@@ -28,7 +28,7 @@
     </table>
 
     <?php
-    
+    include "connect.php";
     if (isset($_POST['submit'])) {
 
         $code = $_POST['code'];
@@ -44,7 +44,7 @@
         }
     }
 
-        include "connect.php";
+        
 
     $sql = "select 
         school.id,
@@ -63,8 +63,11 @@
             echo "<th>Code</th>";
             echo "<th>Description</th>";
             echo "<th>Address</th>";
+            echo "<th colspan='2'>Action</th>";
             echo "</tr>";
             while($row = mysqli_fetch_object($result)) {
+                echo "<form action='edit.php' method='POST'>";
+                echo "<input type='hidden' name='id' value='" . $row->id . "'>";
                 echo "<tr>";
                 echo "<td>" . $row->id . "</td>";
                 echo "<td>" . $row->school_code. "</td>";
@@ -73,6 +76,7 @@
                 echo "<td><a href= 'process.php?action=del&id=" . $row->id . "'
                                 onclick='return confirm(\"are you sure you want to delete this record?\");'>
                                 delete</a></td>";
+                echo "<td><input type='submit' name='subEdit' value='edit'></td>";
                 echo "</tr>";
             }
             echo "</table>";
