@@ -7,11 +7,11 @@
 </head>
 <body>
     <?php
-    if(!isset($login))
-        include "login.php";
-        else{
-            
-        }
+    if (!isset($_SESSION['login']))
+    {
+    include "login.php";
+    }else{
+    echo 'Welcome ' . $_SESSION['login'] . ' <a href="process.php?logout=true">Logout</a>';
     ?>
     <table>
         <form action="index.php" method="POST">

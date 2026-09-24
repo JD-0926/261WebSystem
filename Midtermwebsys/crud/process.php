@@ -43,14 +43,27 @@ if (isset($_POST['submit'])) {
         echo "<p>Error updating record: " . mysqli_error($conn) . "</p>";
     }
 }
-if(isset($_POST['sublogin'])) {
+if(isset($_POST['sub_Login'])){
     $username = $_POST['username'];
-    $password =$_POST['password'];
+    $password = $_POST['password'];
+    
+    $sql = "SELECT * FROM users WHERE username = '$username' AND password = '$password'";
+    $res = mysqli_query($conn, $sql) or die (mysqli_error());
 
-    $sql = "SELECT * FROM users WHERE username like '$username' AND password like '$password'";
-    $res = mysqli_query($conn, $sql) or die(mysqli_error($conn));
-    if(mysqli_fetch_rows($res) ==1) {
-        $login = true;
+    if(mysqli_num_rows($res)>=1){
+        $login = True;
+       
+    $_SESSION['login'] = 'jd';
+
         header("Location: index.php");
     }
-    ?>
+}
+
+if (isset($_GET['logout'])) {
+    session_unset();
+    session_destroy();
+    header("Location: login.php");
+    exit();
+
+}
+?>

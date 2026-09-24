@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td>&nbsp;</td>
-            <td><input type="submit" name="sublogin" value="Login"></td>
+            <td><input type="submit" name="sub_Login" value="Login"></td>
         </tr>
     </table>
 </body>
