@@ -6,6 +6,13 @@
     <title>display records</title>
 </head>
 <body>
+    <?php
+    if(!isset($login))
+        include "login.php";
+        else{
+            
+        }
+    ?>
     <table>
         <form action="index.php" method="POST">
             <tr>
@@ -83,6 +90,7 @@
         }else {
             echo "0 results";
         }
+        
     ?>
 </body>
 </html>
